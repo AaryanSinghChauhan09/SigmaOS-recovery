@@ -1,6 +1,6 @@
 # SigmaOS-recovery
 
-Recovery Tool for SigmaOS inspired by SigmaOS Linux
+Recovery Tool for SigmaOS SigmaOS-native component
 
 - **Category:** Utilities
 - **Engine:** recovery
