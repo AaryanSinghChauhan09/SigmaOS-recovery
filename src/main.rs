@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-recovery — recovery CLI.
 //!
 //! Usage:
