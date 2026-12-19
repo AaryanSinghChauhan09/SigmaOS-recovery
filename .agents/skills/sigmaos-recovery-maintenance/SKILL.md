@@ -1,6 +1,6 @@
 ---
 name: sigmaos-recovery-maintenance
-description: Maintain SigmaOS-recovery (system): No GitHub description is set; component scope remains unclassified.
+description: "Maintain SigmaOS-recovery (system): No GitHub description is set; component scope remains unclassified."
 ---
 
 # SigmaOS-recovery Maintenance & Parity Skill
