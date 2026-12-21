@@ -7,7 +7,7 @@ description = "Provides a minimal recovery mode for a broken SigmaOS install: - 
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-recovery"]
 depends_on = []
 
 [maturity]
