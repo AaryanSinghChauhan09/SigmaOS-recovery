@@ -8,10 +8,10 @@ state. Regenerate rather than hand-editing; per-repo truth lives in
 
 - **Component:** SigmaOS-recovery
 - **Description:** Provides a minimal recovery mode for a broken SigmaOS install: - recovery profiles (console, networking, graphical-fallback) - a guided checklist of diagnostic/repair steps with pass/fail state - snapshot & restore of user/system config files (dotfiles, fstab, network configs) to/from a recovery partition - boot-entry inspection (via injectable backend)
-- **Implementation:** Rust — 3 source file(s), ~1032 LOC + 1 shell script(s), ~77 LOC
+- **Implementation:** Rust — 3 source file(s), ~1032 LOC + 1 shell script(s), ~78 LOC
 - **Language:** rust · **Maturity:** Implemented
 - **Tests:** `tests/` present · **CI workflows:** 2
-- **Last commit:** chore: sync Cargo.toml description from component manifest (2026-12-22)
+- **Last commit:** fix: define root before repo_of so check resolves deps under set -u (2026-12-22)
 - **Working tree:** clean
 
 ## Connection status
