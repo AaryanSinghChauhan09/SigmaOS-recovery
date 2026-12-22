@@ -4,7 +4,7 @@ Provides a minimal recovery mode for a broken SigmaOS install: - recovery profil
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-recovery`
 - **Maturity:** Implemented
 - **Language:** rust
 
