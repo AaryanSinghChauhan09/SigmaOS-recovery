@@ -1,6 +1,7 @@
 ## SigmaOS-recovery
 
 - [Home](Home.md)
+- [Development-Plan](Development-Plan.md) — SigmaOS-recovery — Development Plan
 - [omarchy-recovery-tool_Wiki](omarchy-recovery-tool_Wiki.md) — SigmaOS-recovery Component Wiki
 - [recovery_Wiki](recovery_Wiki.md) — SigmaOS-recovery Component Wiki
 
