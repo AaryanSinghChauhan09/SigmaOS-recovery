@@ -61,7 +61,7 @@ trap 'rm -rf "$STAGE"' EXIT
 mkdir -p "${STAGE}/DEBIAN" \
          "${STAGE}/usr/bin" \
          "${STAGE}/usr/share/doc/sigmaos-recovery"
-install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS-recovery" \
+install -m 755 "target/${TARGET_SUBDIR}${PROFILE}/SigmaOS_recovery" \
         "${STAGE}/usr/bin/sigmaos-recovery"
 install -m 644 debian/copyright \
         "${STAGE}/usr/share/doc/sigmaos-recovery/copyright"
